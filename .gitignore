@@ -1,0 +1,23 @@
+# Vivado temporary files
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.bit
+*.ltx
+
+# Simulation
+*.sim
+*.runs/
+*.cache/
+
+# Vivado folders
+.Xil/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# OS
+.DS_Store
+Thumbs.db
